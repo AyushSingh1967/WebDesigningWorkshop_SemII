@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Result Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+</head>
+<body>
+    <div class="container">
+        <h2> Student Result Calculator </h2>
+        <label>Enter number of subjects</label><br>
+        <input type="number" id="subjects" placeholder="Number of subjects"><br>
+        <button onclick="calculation()">Calculate Results</button><br>
+        <div id="result"></div>
+    </div>
+    <script>
+    function calculation() {
+        let n =document.getElementById("subjects").value;
+        let totalMarks = 0;
+        for(let i=1;i<=n;i++) {
+            let marks = parseFloat(prompt("Enter marks for subject " + i));
+            total = total + marks;
+        }
+        let average = totalMarks / n;
+         let grade;
+         let results;
+         {
+         if (average >=60)  {
+            grade = "A";
+            results = "Pass";}
+         else if (average >=50) {
+            grade = "B";
+            results = "Pass"; } 
+         else if (average >=40) {
+            grade = "C";
+            results = "Pass";} 
+          else {
+            grade = "F";
+            results = "Fail";
+         }
+    }
+}
+    document.getElementById("result").innerHTML = "Total Marks: " + totalMarks + "<br>Average: " + average + "<br>Grade: " + grade + "<br>Results: " + results;     
+   "total marks:"+ total +"<br>"
+   "Average Marks: " + average.tofixed(2) + "<br" +
+   "Result: " + result;
+   
+   </script>
+</body>
+</html>
